@@ -1,0 +1,33 @@
+body {
+    background-color: #d9ebcf;
+    
+}
+div {
+    background-color: #387616;
+    color: #d9ebcf;
+}
+
+.parrafo1{
+    background-color: #92bd7a;
+    color: black;
+}
+
+#span1{
+    background-color: rgb(45, 61, 149);
+    color: rgb(69, 190, 206);
+}
+
+@media(min-width: 100px) and (max-width: 600px){
+    body{
+        background-color: #ddb6fa;
+        color: #5e04a3;
+    }
+}
+
+@media(min-width: 601px) and (max-width: 800px){
+    body{
+        background-color: #99f4fc;
+        color: #067f8a;
+    }
+}
+

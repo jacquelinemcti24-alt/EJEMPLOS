@@ -1,0 +1,24 @@
+<!--ETIQUETAS QUE NOS AYUDAN A QUE EL NAVEGADOR SEPA QUE HACER-->
+<html> 
+    <head>
+        <title>Mi primer pagina</title>
+    </head>
+    <body>
+    <!-- Etqieueta para dar espacio p-->
+       <p>Hola</p> 
+       <p>Aplicaciones web </p>
+       
+    <!-- Etqieueta para dar espacio div-->
+       <div>Hola</div> 
+       <div>Aplicaciones web </div>
+    </body>
+
+    <!-- Etiqueta span: aparece e texto junto-->
+    <span>Hola</span>
+    <span>Aplcacion web</span>
+
+    <!-- Etiqueta a: se comporta como el spam, al no tener el href-->
+    <a>Hipervinculo</a>
+    <a href="">Hipervinculo</a>
+
+</html>
